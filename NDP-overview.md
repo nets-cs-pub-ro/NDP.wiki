@@ -1,3 +1,6 @@
+This paper provides a brief overview of the NDP protocol. A visual explanation of NDP can be found in this [clip](https://www.youtube.com/watch?v=BO0QhaxBRr0).
+A detailed description is available in the Sigcomm 2017 paper: [Re-architecting datacenter stacks for low latency and high performance](https://github.com/nets-cs-pub-ro/NDP/blob/master/doc/ndp.pdf) (best paper award recipient).
+
 The key idea behind NDP is to have switches trim packets on overload instead of dropping them; the resulting headers are queued in a separate, per-port header queue. The switch sends packets from the header and data packet queues per port using a weighted round-robin approach (10 headers for 1 data packet). 
 
 NDP switch buffers are really small: both the data and header buffers are 8 packets long (with 1.5KB packets this means 12KB). Small buffers ensure low latency for short transfers, yet NDP's protocol design also ensures near-optimal throughput for long flows at the same time.
@@ -9,4 +12,3 @@ The NDP transport protocol builds on the switch trimming capability of switches.
 * The receiver will generate an ACK for each data packet received, and a NACK for each header; these are sent immediately to the sender. For every incoming packet/header, the receiver also adds a PULL message to its UNIQUE pull-queue (shared by all incoming connections).
 * The receiver sends out PULL packets to their respective senders, at a paced rate. The pacing is done to ensure that the resulting data packets arrive at line rate. For instance, with 1.5KB MTU, pull packets are sent every 1.2us on a 10Gbps link.
 
-A detailed description of the NDP protocol is available in the Sigcomm 2017 paper: [Re-architecting datacenter stacks for low latency and high performance](https://github.com/nets-cs-pub-ro/NDP/blob/master/doc/ndp.pdf)
