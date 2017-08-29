@@ -8,3 +8,5 @@ The NDP transport protocol builds on the switch trimming capability of switches.
 * Switches may trim packets.
 * The receiver will generate an ACK for each data packet received, and a NACK for each header; these are sent immediately to the sender. For every incoming packet/header, the receiver also adds a PULL message to its UNIQUE pull-queue (shared by all incoming connections).
 * The receiver sends out PULL packets to their respective senders, at a paced rate. The pacing is done to ensure that the resulting data packets arrive at line rate. For instance, with 1.5KB MTU, pull packets are sent every 1.2us on a 10Gbps link.
+
+A detailed description of the NDP protocol is available in the Sigcomm 2017 paper: [Re-architecting datacenter stacks for low latency and high performance](ndp.pdf)
