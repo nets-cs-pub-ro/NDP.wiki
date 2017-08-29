@@ -1,5 +1,4 @@
-This paper provides a brief overview of the NDP protocol. A visual explanation of NDP can be found in this [clip](https://www.youtube.com/watch?v=BO0QhaxBRr0).
-A detailed description is available in the Sigcomm 2017 paper: [Re-architecting datacenter stacks for low latency and high performance](https://github.com/nets-cs-pub-ro/NDP/blob/master/doc/ndp.pdf) (best paper award recipient).
+This paper provides a brief overview of the NDP protocol. A visual explanation of NDP can be found in this [video clip](https://www.youtube.com/watch?v=BO0QhaxBRr0), while a detailed description is available in this [paper](https://github.com/nets-cs-pub-ro/NDP/blob/master/doc/ndp.pdf) published in Sigcomm 2017 (best paper award recipient).
 
 The key idea behind NDP is to have switches trim packets on overload instead of dropping them; the resulting headers are queued in a separate, per-port header queue. The switch sends packets from the header and data packet queues per port using a weighted round-robin approach (10 headers for 1 data packet). 
 
