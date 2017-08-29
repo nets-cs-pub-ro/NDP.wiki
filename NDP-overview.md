@@ -6,7 +6,7 @@ NDP switch buffers are really small: both the data and header buffers are 8 pack
 
 The NDP transport protocol builds on the packet trimming capability of switches. The key assumption of the transport is that it runs in a multipath network topology where the core is sufficiently provisioned to avoid persistent overload, and where the different paths between any two servers are of equal length. All Clos topologies used in practice meet these assumptions. NDP operation can be summarized as follows:
 * Senders send an initial window of data at line rate, then wait for PULL packets from receivers before sending more data.
-* Packets are sent on all available paths in a per sender round-robin fashion (switch level packet-level load balancing also works but requires slightly larger packets to ensure full utilization - 10 packets)
+* Packets are sent on all available paths in a per sender round-robin fashion (switch level packet-level load balancing also works but requires slightly larger switch buffers to ensure full utilization - 10 packets)
 * Switches may trim packets.
 * The receiver will generate an ACK for each data packet received, and a NACK for each header; these are sent immediately to the sender. For every incoming packet/header, the receiver also adds a PULL message to its UNIQUE pull-queue (shared by all incoming connections).
 * The receiver sends out PULL packets to their respective senders, at a paced rate. The pacing is done to ensure that the resulting data packets arrive at line rate. For instance, with 1.5KB MTU, pull packets are sent every 1.2us on a 10Gbps link.
