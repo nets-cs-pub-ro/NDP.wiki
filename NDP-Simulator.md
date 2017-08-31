@@ -46,6 +46,10 @@ You can play with the simulator by increasing the topology size (we ran upto 819
 ## Running other experiments
 To run incast or other experiments, the workflow is roughly the same. Run the appropriate htsim_* executable and provide the required parameters. You will however have to figure out exactly how to get the interesting outputs, as parse_output only shows average throughputs which in some cases are not very useful (e.g. for incast).
 
+The [EXAMPLES](https://github.com/nets-cs-pub-ro/NDP/tree/master/sim/EXAMPLES)
+directory of the simulator contains a number of prepackaged experiments,
+including those that generate a number of the figures from the NDP Sigcomm'17 paper.
+
 ## Customizing experiments
 To understand how you can customize existing experiments or create new ones, let us slowly go through one of the experiment files, namely main_ndp_permutation.cpp. We will only highlight the more interesting aspects in the file.
 
