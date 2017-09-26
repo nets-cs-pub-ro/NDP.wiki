@@ -36,7 +36,7 @@ The figure below represents the configuration we have used:
 
 ![Topology](https://www.cl.cam.ac.uk/~ga288/figures/ndp-topology-paper.png)
 
-Once you have the bitfile created with the install_ndp.sh script, then you have a classic NDP switch that you can use to configure the NetFPGAs named **NDP AGG1** and **NDP AGG2**. To generate the bitfile for the configuration of **NDP TOR1**, **NDP TOR2**, **NDP TOR3** and **NDP TOR4** you need to patch the ndp_mudules with the provided patch _ndp_patch_tor.diff_.
+Once you have the bitfile created with the install_ndp.sh script, then you have a classic NDP switch that you can use to configure the NetFPGAs named **NDP AGG1** and **NDP AGG2**. To generate the bitfile for the configuration of **NDP TOR1**, **NDP TOR2**, **NDP TOR3** and **NDP TOR4** you need to patch the ndp_mudules with the provided patch _ndp_patch_tor.diff_. After you apply the patch, then you need to run the synthesis again.
 
 
 
