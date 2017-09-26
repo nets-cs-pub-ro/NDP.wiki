@@ -27,7 +27,7 @@ If you plan, to use the try the NDP switch in a FAT TREE topology, then keep in 
 Specifically, figure below represents the configuration we have used:
 
 
-![Topology](https://www.cl.cam.ac.uk/~ga288/figures/ndp-topology-paper.pdf)
+![Topology](https://www.cl.cam.ac.uk/~ga288/figures/ndp-topology-paper.png)
 
 
 
