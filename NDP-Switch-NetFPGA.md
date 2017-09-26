@@ -7,6 +7,10 @@ First, you need to have access to the NetFPGA-SUME codebase. This is because the
 
 If you are **NOT** a member of the NetFPGA beta program, then you need to register [here](http://netfpga.org/site/#SUME_reg_form) to get access to the [NetFPGA-SUME-live repo](https://github.com/NetFPGA/NetFPGA-SUME-live)
 
+If you have already access to the NetFPGA-SUME-live repo, then you just need to run the provided script:
+
+    sh install_ndp.sh
+
 
 
 
