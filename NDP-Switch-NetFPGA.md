@@ -1,6 +1,8 @@
 To get started with the NDP Switch on NetFPGA code, first clone the NDP repository. The code is in the switch/netfpga/ directory. You need a [NetFPGA-SUME](https://www.netfpga.org) to run this project.
 All the information related on how to set up a NetFPGA-SUME box can be found in the [NetFPGA-SUME Wiki](https://github.com/NetFPGA/NetFPGA-SUME-public/wiki).
 
+_The NDP switch is a layer 2 learning switch with NDP capabilities. The forwarding table is limited to 16 entries._
+
 ## Building the bitfile
 
 First, you need to have access to the NetFPGA-SUME codebase. This is because the NDP Switch on NetFPGA is based on the [Reference Switch Lite](https://github.com/NetFPGA/NetFPGA-SUME-public/wiki/NetFPGA-SUME-Reference-Learning-Switch-Lite) project.
@@ -23,11 +25,14 @@ When the process is finished, the NetFPGA configuration bitfile for NDP will be 
 
 ## Running the NDP switch
 Once the NetFPGA has been programmed with the freshly generated NDP, the board should behave as described in the apposite section of the NDP paper.
-If you plan, to use the try the NDP switch in a FAT TREE topology, then keep in mind that the switch **DOES NOT** implement any kind of spanning tree mechanic. To perform the tests described in the paper, we disabled the broadcast on some specific port in order to avoid closed loops.
+
+If you plan, to use the try the NDP switch in a FAT TREE topology, then keep in mind that the switch **DOES NOT** implement any kind of spanning tree mechanic. To perform the tests described in the paper, we disabled the broadcast on some specific ports in order to avoid closed loops.
 Specifically, figure below represents the configuration we have used:
 
 
 ![Topology](https://www.cl.cam.ac.uk/~ga288/figures/ndp-topology-paper.png)
+
+Once you have the bitfile created with the install_ndp.sh script, then you have an NDP switch that 
 
 
 
