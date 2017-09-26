@@ -26,13 +26,17 @@ When the process is finished, the NetFPGA configuration bitfile for NDP will be 
 ## Running the NDP switch
 Once the NetFPGA has been programmed with the freshly generated NDP, the board should behave as described in the apposite section of the NDP paper.
 
-If you plan, to use the try the NDP switch in a FAT TREE topology, then keep in mind that the switch **DOES NOT** implement any kind of spanning tree mechanic. To perform the tests described in the paper, we disabled the broadcast on some specific ports in order to avoid closed loops.
-Specifically, figure below represents the configuration we have used:
+If you plan to try the NDP switch in a FAT TREE topology, then keep in mind that currently the switch **DOES NOT** implement any kind of spanning tree mechanic. If the spanning tree option would have been available (we are seeking for contributors!!!), you could have try straight away the Fat Tree topology by just connecting the NetFPGA boards and program them with the NDP bitfile. However this is not possible at the moment :(.  
 
+To perform the tests described in the paper and dealing with a Fat Tree topology we created two version of the NDP switch to avoid closed loops:
+1. NDP: this is the classic NDP switch. It is a layer 2 learning switch with NDP capabilities. If the _DST-MAC-ADDRESS_ of the received packet is not recorded in the forwarding table, then the packet is flooded to all the port except the one where the packet has been received.
+2. NDP-TOR: this is a customised version of the NDP. In this version, if the _DST-MAC-ADDRESS_ of the received packet is not recorded in the forwarding table, then the packet is **NOT** flooded to all the port (except the one where the packet has been received), but just to specific ones.
+
+The figure below represents the configuration we have used:
 
 ![Topology](https://www.cl.cam.ac.uk/~ga288/figures/ndp-topology-paper.png)
 
-Once you have the bitfile created with the install_ndp.sh script, then you have an NDP switch that 
+Once you have the bitfile created with the install_ndp.sh script, then you have a classic NDP switch that you can use to configure the NetFPGAs named **NDP AGG1** and **NDP AGG2**. To generate the bitfile for the configuration of **NDP TOR1**, **NDP TOR2**, **NDP TOR3** and **NDP TOR4** you need to patch the ndp_mudules with the provided patch _ndp_patch_tor.diff_.
 
 
 
