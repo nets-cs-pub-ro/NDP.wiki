@@ -11,6 +11,14 @@ If you have already access to the NetFPGA-SUME-live repo, then you just need to 
 
     sh install_ndp.sh
 
+The scripts will perform the following operations:
+1. Clone the NetFPGA-SUME-live repository (**IMPORTANT**: you will be asked to insert your github credentials in order to successfully execute the command.
+2. Checkout the NetFPGA-SUME release 1.5. This is because, the NDP switch has been successfully tested with that specific NetFPGA version.
+3. Add the NDP specific modules located in ./ndp_modules/* in the freshly cloned NetFPGA-SUME-live library.
+4. Patch some NetFPGA specific files to compile the NDP project.
+5. Create both the NDP and NetFPGA cores (**WARNING**: this operation will take around 10 minutes, depending on the system).
+6. Create the NDP bitfile (**WARNING: this operation will take around 1 hour, depending on the system).
+
 
 
 
