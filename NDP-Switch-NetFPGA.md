@@ -19,6 +19,18 @@ The scripts will perform the following operations:
 5. Create both the NDP and NetFPGA cores (**WARNING**: this operation will take around 10 minutes, depending on the system).
 6. Create the NDP bitfile (**WARNING**: this operation will take around 1 hour, depending on the system).
 
+When the process is finished, the NetFPGA configuration bitfile for NDP will be found in ./NetFPGA-SUME-live/contrib-projects/ndp/bitfiles. Please, refer to the [NetFPGA-SUME Wiki](https://github.com/NetFPGA/NetFPGA-SUME-public/wiki) for any information related to NetFPGA-SUME programming and bring up.
+
+## Running the NDP switch
+Once the NetFPGA has been programmed with the freshly generated NDP, the board should behave as described in the apposite section of the NDP paper.
+If you plan, to use the try the NDP switch in a FAT TREE topology, then keep in mind that the switch **DOES NOT** implement any kind of spanning tree mechanic. To perform the tests described in the paper, we disabled the broadcast on some specific port in order to avoid closed loops.
+Specifically, figure below represents the configuration we have used:
+
+
+
+
+
+
 
 
 
