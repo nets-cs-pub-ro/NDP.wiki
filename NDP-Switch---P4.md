@@ -1,4 +1,4 @@
-To get started with the NDP Switch implemented in P4, first clone the NDP repository. The code is in the switch/p4/ndp_router.p4. You need an instalation of the P4 suite to run this project; download the latest one from <a href="p4.org">p4.org</a>.
+To get started with the NDP Switch implemented in P4, first clone the NDP repository. The code is in the switch/p4/ndp_router.p4. You need an instalation of the P4 suite to run this project; download the latest one from <a href="https://p4.org/">p4.org</a>.
 
 Note that this implementation has only been tested in the behavioral mode switch (a software P4 switch), so it may not work as is on actual hardware (e.g. the Barefoot Tofino switch). 
 
