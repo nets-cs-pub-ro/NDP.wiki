@@ -1,6 +1,6 @@
 A draft implementation of NDP in P4 is provided here. This implementation has only been tested in the behavioral mode switch (a software P4 switch), so it may not work as is on actual hardware (e.g. the Barefoot Tofino switch). You can download the code here.
 
-![NDP P4 implementation overview](doc/ndp-p4.pdf)
+![NDP P4 implementation overview](https://github.com/nets-cs-pub-ro/NDP/blob/master/doc/ndp-p4.pdf)
 
 The design of the P4 implementation of the NDP switch is shown in the figure above. It assumes the existence of at least two queues between the ingress and egress pipelines, with the egress_priority metadata deciding which packet goes into which queue. The NDP modifications are demonstrated on the simple switch device assuming a single output interface, but they could be added to any P4 switch and easily modified to handle multiple output ports.
 
