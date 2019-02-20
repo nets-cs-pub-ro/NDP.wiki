@@ -4,7 +4,7 @@ NDP is a redesign of the datacenter transport stack including switches, transpor
 
 The purpose of this repo is to help researchers and practitioners experiment with NDP. The resources included in this repo include:
 * The NDP implementation in the htsim simulator: [code](https://github.com/nets-cs-pub-ro/NDP/tree/master/sim),  [documentation](https://github.com/nets-cs-pub-ro/NDP/wiki/NDP-Simulator)
-* The NDP stack implementation in Linux (based on DPDK) (soon)
+* The NDP stack implementation in Linux (based on DPDK): [code](https://github.com/nets-cs-pub-ro/NDP/tree/master/host_impl), [documentation](https://github.com/nets-cs-pub-ro/NDP/blob/master/host_impl/README.md)
 * The NetFPGA switch implementation [code](https://github.com/nets-cs-pub-ro/NDP/tree/master/switch/netfpga),  [documentation](https://github.com/nets-cs-pub-ro/NDP/wiki/NDP-Switch-NetFPGA)
 * The P4 switch implementation (soon)
 * The NDP switch software implementation over DPDK (soon)
