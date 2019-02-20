@@ -6,7 +6,7 @@ The purpose of this repo is to help researchers and practitioners experiment wit
 * The NDP implementation in the htsim simulator: [code](https://github.com/nets-cs-pub-ro/NDP/tree/master/sim),  [documentation](https://github.com/nets-cs-pub-ro/NDP/wiki/NDP-Simulator)
 * The NDP stack implementation in Linux (based on DPDK): [code](https://github.com/nets-cs-pub-ro/NDP/tree/master/host_impl), [documentation](https://github.com/nets-cs-pub-ro/NDP/blob/master/host_impl/README.md)
 * The NetFPGA switch implementation [code](https://github.com/nets-cs-pub-ro/NDP/tree/master/switch/netfpga),  [documentation](https://github.com/nets-cs-pub-ro/NDP/wiki/NDP-Switch-NetFPGA)
-* The P4 switch implementation (soon)
-* The NDP switch software implementation over DPDK (soon)
+* The P4 switch implementation: [code](https://github.com/nets-cs-pub-ro/NDP/tree/master/switch/P4), [documentation](https://github.com/nets-cs-pub-ro/NDP/wiki/NDP-Switch---P4)
+* The NDP switch software implementation over DPDK (broken currently; no plans to release).
 
 NDP is the result of a three year collaboration between University Politehnica of Bucharest (Costin Raiciu, Alexandru Agache and Andrei Voinescu), University College London (Mark Handley) and University of Cambridge (Gianni Antichi, Marcin Wojcik and Andrew Moore). Funding for this work has been partly provided by Trilogy 2 FP7 and SSICLOPS H2020 projects (European Commission).
