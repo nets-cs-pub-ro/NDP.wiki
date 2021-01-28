@@ -1,6 +1,6 @@
 Welcome to the NDP Repository. 
 
-NDP is a redesign of the datacenter transport stack including switches, transport protocol and endpoint implementations. A great way to start learning about NDP is to watch this short [movie clip](https://www.youtube.com/watch?v=BO0QhaxBRr0). You can find a more detailed overview of NDP operation in the [overview](NDP-Overview) page and in the Sigcomm 2017 paper:(http://nets.cs.pub.ro/~costin/files/ndp.pdf). 
+NDP is a redesign of the datacenter transport stack including switches, transport protocol and endpoint implementations. A great way to start learning about NDP is to watch this short [movie clip](https://www.youtube.com/watch?v=BO0QhaxBRr0). You can find a more detailed overview of NDP operation in the [overview](NDP-Overview) page and in the Sigcomm 2017 [paper](http://nets.cs.pub.ro/~costin/files/ndp.pdf). 
 
 The purpose of this repo is to help researchers and practitioners experiment with NDP. The resources included in this repo include:
 * The NDP implementation in the htsim simulator: [code](https://github.com/nets-cs-pub-ro/NDP/tree/master/sim),  [documentation](https://github.com/nets-cs-pub-ro/NDP/wiki/NDP-Simulator)
